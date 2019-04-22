@@ -1,3 +1,10 @@
+# 1.0.4
+* macro 적용
+* multiple trackings, impressions, errors 적용
+
+# 1.0.3.4
+* 버전 오류 수정
+
 # 1.0.3.3
 * 아이콘 표시 오류 수정
 
