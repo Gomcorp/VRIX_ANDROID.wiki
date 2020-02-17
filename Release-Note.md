@@ -1,3 +1,7 @@
+# 1.1.0
+* targetSdkVersion 37
+* glide 라이브러리 버전 변경
+
 # 1.0.4
 * macro 적용
 * multiple trackings, impressions, errors 적용
