@@ -1,4 +1,7 @@
-# 1.1.0
+# 1.1.1
+* clearText 처리
+
+# 1.1.0 --- 중단예정
 * targetSdkVersion 28
 * glide 라이브러리 버전 변경
 
